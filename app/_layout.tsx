@@ -5,9 +5,6 @@ import { Session } from '@supabase/supabase-js'
 import { supabase } from '@/lib/supabase'
 import { View } from 'react-native'
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-type AnyRoute = any
-
 export default function RootLayout() {
   const [session, setSession] = useState<Session | null | undefined>(undefined)
   const segments = useSegments()
@@ -32,9 +29,9 @@ export default function RootLayout() {
     const inAppGroup = (segments[0] as string) === '(app)'
 
     if (!session && !inAuthGroup) {
-      router.replace('/(auth)/login' as AnyRoute)
+      router.replace('/(auth)/login')
     } else if (session && !inAppGroup) {
-      router.replace('/(app)' as AnyRoute)
+      router.replace('/(app)')
     }
   }, [session, segments])
 
