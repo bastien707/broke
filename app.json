@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Broke",
+    "slug": "broke",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "broke",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a0f"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.bastien707.broke"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
